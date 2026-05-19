@@ -1,0 +1,1705 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الفهد لإكسسوارات السيارات | النسخة الاحترافية الفاخرة</title>
+    <meta name="description" content="متجر الفهد لزينة وإكسسوارات السيارات - وجهتك الأولى للحصول على أفضل وأحدث كماليات السيارات بجودة عالية وأسعار تنافسية">
+    <meta name="keywords" content="اكسسوارات سيارات, زينة سيارات, كماليات السيارات, الفهد للسيارات, مرسيدس, بي ام دبليو, تويوتا">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ===== LUXURY AUTOMOTIVE MODERN VARIABLES ===== */
+        :root {
+            --primary: #060c18;
+            --primary-light: #0f1b35;
+            --primary-glow: rgba(15, 27, 53, 0.8);
+            --accent: #f4a261;
+            --accent-gradient: linear-gradient(135deg, #f4a261 0%, #e76f51 100%);
+            --accent-dark: #e76f51;
+            --text-light: #f8f9fa;
+            --text-dark: #212529;
+            --text-muted: #94a3b8;
+            --bg-glass: rgba(15, 27, 53, 0.55);
+            --bg-glass-dark: rgba(6, 12, 24, 0.85);
+            --border-glass: rgba(255, 255, 255, 0.08);
+            --shadow-premium: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+            --shadow-glow: 0 0 20px rgba(244, 162, 97, 0.2);
+            --border-radius: 20px;
+            --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            --font-cairo: 'Cairo', sans-serif;
+            --whatsapp-green: #25D366;
+        }
+
+        /* ===== PREMIUM CINEMATIC ARABIC BACKGROUND & OVERLAYS ===== */
+        body {
+            font-family: var(--font-cairo);
+            background: linear-gradient(180deg, rgba(6, 12, 24, 0.88) 0%, rgba(2, 4, 8, 0.95) 100%), 
+                        url('https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?q=80&w=1920') no-repeat center center fixed;
+            background-size: cover;
+            color: var(--text-light);
+            line-height: 1.6;
+            direction: rtl;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Dynamic Parallax Background Movement Effect */
+        body::before {
+            content: '';
+            position: fixed;
+            top: -10%; left: -10%; width: 120%; height: 120%;
+            background: radial-gradient(circle at 80% 20%, rgba(244, 162, 97, 0.06) 0%, transparent 50%),
+                        radial-gradient(circle at 10% 80%, rgba(231, 111, 81, 0.04) 0%, transparent 40%);
+            z-index: -1;
+            pointer-events: none;
+            animation: backgroundMotion 30s infinite alternate ease-in-out;
+        }
+
+        @keyframes backgroundMotion {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(2%, 2%) scale(1.03); }
+        }
+
+        /* ===== GLOBAL INITIALIZATION ===== */
+        * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; }
+        html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+        .container { width: 94%; max-width: 1440px; margin: 0 auto; padding: 0 15px; }
+        input, select, textarea, button { font-family: var(--font-cairo); }
+
+        .scroll-progress {
+            position: fixed; top: 0; right: 0; left: 0; height: 4px;
+            background: var(--accent-gradient); transform: scaleX(0);
+            transform-origin: right; z-index: 2000;
+        }
+
+        /* ===== NAVIGATION BAR ===== */
+        header {
+            background: var(--bg-glass-dark); backdrop-filter: blur(25px); -webkit-backdrop-filter: blur(25px);
+            border-bottom: 1px solid var(--border-glass); position: sticky; top: 0; z-index: 1000;
+            box-shadow: var(--shadow-premium); transition: var(--transition-smooth);
+        }
+        .header-content { display: flex; justify-content: space-between; align-items: center; padding: 0.8rem 0; }
+        .logo-container { display: flex; align-items: center; gap: 15px; text-decoration: none; }
+        .logo-img {
+            width: 55px; height: 55px; background: var(--accent-gradient); border-radius: var(--border-radius);
+            display: flex; align-items: center; justify-content: center; box-shadow: 0 0 25px rgba(244, 162, 97, 0.35);
+        }
+        .logo-img i { font-size: 1.7rem; color: #030712; }
+        .logo-main { font-size: 2.2rem; font-weight: 900; color: #fff; line-height: 1; letter-spacing: 1px; }
+        .logo-subtitle { font-size: 0.95rem; color: var(--accent); font-weight: 600; margin-top: 2px; }
+        
+        nav ul { display: flex; list-style: none; gap: 1rem; align-items: center; }
+        nav a {
+            color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 1.05rem;
+            transition: var(--transition-smooth); padding: 10px 20px; border-radius: 12px;
+            display: flex; align-items: center; gap: 8px;
+        }
+        nav a:hover, nav li.active a { color: #fff; background: rgba(255, 255, 255, 0.05); box-shadow: inset 0 1px 1px rgba(255,255,255,0.1); }
+        
+        .nav-actions { display: flex; align-items: center; gap: 1.5rem; }
+        .nav-icon-btn {
+            background: rgba(255,255,255,0.04); border: 1px solid var(--border-glass); color: #fff;
+            width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            cursor: pointer; position: relative; transition: var(--transition-smooth);
+        }
+        .nav-icon-btn:hover { transform: translateY(-3px); border-color: var(--accent); box-shadow: var(--shadow-glow); color: var(--accent); }
+        .cart-count {
+            position: absolute; top: -4px; right: -4px; background: var(--accent-gradient);
+            color: #030712; font-size: 0.8rem; font-weight: 800; width: 22px; height: 22px;
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+        }
+
+        /* ===== HERO INTERACTIVE BANNER ===== */
+        .hero {
+            position: relative; padding: 11rem 0 9rem; text-align: center; overflow: hidden;
+            background: radial-gradient(circle at center, rgba(15, 27, 53, 0.4) 0%, rgba(6, 12, 24, 0.8) 100%);
+            border-bottom: 1px solid var(--border-glass);
+        }
+        .hero-canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+        .hero-content { position: relative; z-index: 2; max-width: 950px; margin: 0 auto; }
+        .hero h1 { font-size: 4.5rem; font-weight: 900; line-height: 1.2; margin-bottom: 1.5rem; text-shadow: 0 4px 25px rgba(0,0,0,0.8); }
+        .hero h1 span { color: transparent; -webkit-text-stroke: 1px #fff; background: var(--accent-gradient); -webkit-background-clip: text; background-clip: text; }
+        .hero p { font-size: 1.4rem; color: var(--text-muted); margin-bottom: 3.5rem; }
+        
+        .btn-premium {
+            background: var(--accent-gradient); color: #030712; padding: 16px 38px; border-radius: var(--border-radius);
+            text-decoration: none; font-weight: 800; font-size: 1.15rem; border: none; cursor: pointer;
+            display: inline-flex; align-items: center; gap: 12px; box-shadow: 0 12px 35px rgba(244, 162, 97, 0.35);
+            transition: var(--transition-smooth);
+        }
+        .btn-premium:hover { transform: translateY(-5px); box-shadow: 0 20px 45px rgba(244, 162, 97, 0.55); }
+
+        /* ===== FLASH BANNER ===== */
+        .flash-banner {
+            background: var(--accent-gradient); color: #030712; padding: 14px; text-align: center;
+            font-weight: 800; display: flex; justify-content: center; align-items: center; gap: 20px; box-shadow: var(--shadow-premium);
+        }
+        .flash-timer { background: #030712; color: #fff; padding: 4px 14px; border-radius: 8px; font-family: monospace; font-size: 1.2rem; }
+
+        /* ===== SEARCH BAR ===== */
+        .search-wrapper { margin: -45px auto 5rem; max-width: 750px; position: relative; z-index: 10; padding: 0 15px; }
+        .search-bar-container {
+            display: flex; background: rgba(15, 27, 53, 0.95); border: 1px solid var(--border-glass);
+            padding: 12px; border-radius: var(--border-radius); backdrop-filter: blur(20px);
+            box-shadow: var(--shadow-premium), var(--shadow-glow);
+        }
+        .search-bar-container input { flex: 1; background: transparent; border: none; outline: none; color: #fff; padding: 0 15px; font-size: 1.15rem; }
+        .search-bar-container input::placeholder { color: var(--text-muted); }
+        .search-bar-container button { background: var(--accent-gradient); border: none; padding: 12px 28px; border-radius: 14px; color: #030712; font-weight: 800; cursor: pointer; }
+
+        /* ===== LAYOUT & GRID CARDS ===== */
+        .section-header { text-align: center; margin-bottom: 4rem; position: relative; }
+        .section-header h2 { font-size: 3.2rem; font-weight: 900; color: #fff; text-shadow: 0 4px 15px rgba(0,0,0,0.5); }
+        .section-header h2 span { color: var(--accent); }
+        .section-header p { color: var(--text-muted); font-size: 1.2rem; margin-top: 0.5rem; }
+
+        .brands-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 2.5rem; }
+        .brand-premium-card {
+            background: var(--bg-glass); border: 1px solid var(--border-glass); border-radius: var(--border-radius);
+            overflow: hidden; cursor: pointer; transition: var(--transition-smooth); backdrop-filter: blur(15px);
+        }
+        .brand-premium-card:hover { transform: translateY(-12px); border-color: var(--accent); box-shadow: var(--shadow-premium), var(--shadow-glow); }
+        .brand-img-wrap { height: 170px; background: #fff; display: flex; align-items: center; justify-content: center; padding: 25px; transition: var(--transition-smooth); }
+        .brand-premium-card:hover .brand-img-wrap { background: #f8f9fa; }
+        .brand-img-wrap img { max-width: 100%; max-height: 110px; object-fit: contain; transition: transform 0.5s ease; }
+        .brand-premium-card:hover .brand-img-wrap img { transform: scale(1.15); }
+        .brand-premium-meta { padding: 1.4rem; text-align: center; font-weight: 800; font-size: 1.2rem; background: var(--primary-light); color: #fff; border-top: 1px solid var(--border-glass); }
+
+        /* ===== CATALOG INTERFACE ===== */
+        .catalog-layout { display: none; padding: 2rem 0 6rem; }
+        .catalog-header-banner {
+            position: relative; height: 300px; border-radius: var(--border-radius); overflow: hidden;
+            margin-bottom: 3.5rem; display: flex; align-items: center; padding: 0 4rem;
+            background-size: cover; background-position: center; border: 1px solid var(--border-glass);
+            box-shadow: var(--shadow-premium);
+        }
+        .catalog-header-banner::before { content: ''; position: absolute; top:0; left:0; width:100%; height:100%; background: rgba(6, 12, 24, 0.78); backdrop-filter: blur(6px); }
+        .catalog-banner-inner { position: relative; z-index: 2; display: flex; align-items: center; gap: 3rem; }
+        .catalog-banner-logo { width: 130px; height: 130px; background: #fff; border-radius: 50%; padding: 20px; object-fit: contain; box-shadow: var(--shadow-premium); }
+        .catalog-banner-text h1 { font-size: 3rem; color: #fff; font-weight: 800; margin-bottom: 0.5rem; }
+        .catalog-banner-text p { color: var(--text-muted); font-size: 1.2rem; }
+
+        /* FILTERS & PRODUCT CARDS */
+        .filter-control-panel { background: var(--primary-light); border: 1px solid var(--border-glass); border-radius: var(--border-radius); padding: 1.8rem; margin-bottom: 3.5rem; display: flex; flex-wrap: wrap; gap: 2rem; }
+        .filter-box { display: flex; flex-direction: column; gap: 0.6rem; flex: 1; min-width: 220px; }
+        .filter-box label { font-size: 0.95rem; color: var(--text-muted); font-weight: 700; }
+        .filter-box select, .filter-box input { background: var(--primary); border: 1px solid var(--border-glass); padding: 12px 16px; border-radius: 10px; color: #fff; outline: none; font-size: 1rem; }
+        
+        .products-showcase-wrapper { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 3rem; }
+        .product-premium-card { background: var(--bg-glass); border: 1px solid var(--border-glass); border-radius: var(--border-radius); overflow: hidden; display: flex; flex-direction: column; transition: var(--transition-smooth); backdrop-filter: blur(15px); }
+        .product-premium-card:hover { transform: translateY(-15px); border-color: var(--accent); box-shadow: var(--shadow-premium), var(--shadow-glow); }
+        .prod-image-frame { height: 260px; background: #fff; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 30px; }
+        .prod-image-frame img { max-width: 100%; max-height: 100%; object-fit: contain; transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+        .product-premium-card:hover .prod-image-frame img { transform: scale(1.12) rotate(1deg); }
+        
+        .wishlist-trigger { position: absolute; top: 15px; left: 15px; width: 44px; height: 44px; background: rgba(6,12,24,0.7); border: 1px solid var(--border-glass); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; cursor: pointer; transition: var(--transition-smooth); z-index: 5; backdrop-filter: blur(5px); }
+        .wishlist-trigger.active { color: #e76f51; background: #fff; box-shadow: 0 0 15px rgba(231,111,81,0.5); }
+        .prod-meta-tag { position: absolute; top: 15px; right: 15px; background: var(--accent-gradient); color: #030712; padding: 6px 14px; border-radius: 8px; font-size: 0.85rem; font-weight: 800; }
+        
+        .prod-details-pane { padding: 2.2rem; flex-grow: 1; display: flex; flex-direction: column; }
+        .prod-title-text { font-size: 1.4rem; font-weight: 800; color: #fff; margin-bottom: 0.8rem; }
+        .prod-desc-text { font-size: 0.95rem; color: var(--text-muted); margin-bottom: 1.8rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .rating-stars { color: #ffd700; font-size: 0.9rem; margin-bottom: 1.2rem; }
+        .price-group { display: flex; align-items: baseline; gap: 12px; margin-top: auto; margin-bottom: 1.8rem; }
+        .current-price { font-size: 1.9rem; font-weight: 900; color: var(--accent); }
+        .old-price { font-size: 1.2rem; color: var(--text-muted); text-decoration: line-through; }
+        .action-button-group { display: flex; gap: 12px; }
+        .btn-card-action { flex: 1; padding: 14px; border-radius: 12px; border: none; font-weight: 800; font-size: 1rem; cursor: pointer; transition: var(--transition-smooth); display: flex; align-items: center; justify-content: center; gap: 8px; }
+        .btn-cart-add { background: var(--accent-gradient); color: #030712; }
+        .btn-quick-view { background: rgba(255,255,255,0.05); color: #fff; border: 1px solid var(--border-glass); }
+        .btn-quick-view:hover { background: rgba(255,255,255,0.15); }
+
+        /* ===== CHECKOUT MODULE ===== */
+        .checkout-layout { display: none; padding: 4rem 0 7rem; }
+        .checkout-grid-split { display: grid; grid-template-columns: 1.6fr 1fr; gap: 3.5rem; }
+        @media(max-width: 992px) { .checkout-grid-split { grid-template-columns: 1fr; } }
+        .billing-card-pane { background: var(--primary-light); border: 1px solid var(--border-glass); border-radius: var(--border-radius); padding: 3rem; box-shadow: var(--shadow-premium); position: relative; }
+        .billing-card-pane h3 { font-size: 1.8rem; font-weight: 800; margin-bottom: 2rem; border-bottom: 1px solid var(--border-glass); padding-bottom: 1rem; color: #fff; display: flex; align-items: center; gap: 12px; }
+        .billing-form-group { display: flex; flex-direction: column; gap: 0.7rem; margin-bottom: 1.8rem; }
+        .billing-form-group label { font-size: 1rem; font-weight: 700; color: var(--text-muted); }
+        .billing-form-group input, .billing-form-group select, .billing-form-group textarea { background: var(--primary); border: 1px solid var(--border-glass); padding: 14px 18px; border-radius: 10px; color: #fff; outline: none; font-size: 1rem; transition: var(--transition-smooth); }
+        .billing-form-group input:focus, .billing-form-group select:focus, .billing-form-group textarea:focus { border-color: var(--accent); box-shadow: var(--shadow-glow); }
+
+        /* Searchable Input Custom styling for dropdown */
+        .searchable-select-wrapper { position: relative; }
+        .search-dropdown-input { width: 100%; padding-left: 35px !important; }
+        .searchable-dropdown-list {
+            position: absolute; top: 100%; left: 0; width: 100%; max-height: 250px; overflow-y: auto;
+            background: var(--primary-light); border: 1px solid var(--accent); border-radius: 10px;
+            z-index: 100; display: none; box-shadow: var(--shadow-premium); list-style: none; margin-top: 5px;
+        }
+        .searchable-dropdown-list li { padding: 12px 18px; cursor: pointer; color: #fff; transition: 0.2s; border-bottom: 1px solid rgba(255,255,255,0.03); font-weight: 600; }
+        .searchable-dropdown-list li:hover { background: var(--accent-gradient); color: #030712; }
+
+        /* LOADING ANIMATION FOR CHECKOUT SUBMISSION */
+        .loading-submit-overlay { display: none; position: absolute; top:0; left:0; width:100%; height:100%; background:rgba(6, 12, 24, 0.9); border-radius:var(--border-radius); z-index:20; align-items:center; justify-content:center; flex-direction:column; gap:20px; }
+        .spinner-loader { border: 4px solid rgba(255,255,255,0.1); border-left-color: var(--accent); border-radius: 50%; width: 50px; height: 50px; animation: spinLoader 1s linear infinite; }
+        @keyframes spinLoader { to { transform: rotate(360deg); } }
+
+        /* ===== FUTURISTIC ADMIN DASHBOARD PANEL ===== */
+        .admin-dashboard-layout { display: none; padding: 3rem 0 7rem; }
+        .admin-sidebar-grid { display: grid; grid-template-columns: 280px 1fr; gap: 3.5rem; }
+        @media(max-width: 992px) { .admin-sidebar-grid { grid-template-columns: 1fr; } }
+        
+        .admin-nav-sidebar { background: rgba(15, 27, 53, 0.75); border: 1px solid var(--border-glass); border-radius: var(--border-radius); padding: 2rem 1.5rem; height: fit-content; backdrop-filter: blur(20px); box-shadow: var(--shadow-premium); }
+        .admin-nav-sidebar ul { list-style: none; display: flex; flex-direction: column; gap: 0.8rem; }
+        .admin-sidebar-link {
+            display: flex; align-items: center; gap: 14px; padding: 14px 18px; color: var(--text-muted);
+            text-decoration: none; border-radius: 12px; font-weight: 700; font-size: 1.05rem; cursor: pointer; transition: var(--transition-smooth);
+        }
+        .admin-sidebar-link i { font-size: 1.2rem; transition: var(--transition-smooth); }
+        .admin-sidebar-link.active, .admin-sidebar-link:hover { background: var(--primary); color: var(--accent); box-shadow: var(--shadow-glow); }
+        .admin-sidebar-link:hover i { transform: scale(1.2); }
+
+        .admin-content-window { display: flex; flex-direction: column; gap: 3rem; }
+        .stats-dashboard-matrix { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; }
+        .metric-matrix-card {
+            background: linear-gradient(145deg, #0f1b35 0%, #060c18 100%);
+            border: 1px solid var(--border-glass); border-radius: var(--border-radius); padding: 2rem;
+            display: flex; align-items: center; gap: 22px; box-shadow: var(--shadow-premium); transition: var(--transition-smooth);
+        }
+        .metric-matrix-card:hover { transform: translateY(-5px); border-color: var(--accent); }
+        .metric-card-icon { width: 60px; height: 60px; border-radius: 14px; background: rgba(244, 162, 97, 0.1); display: flex; align-items: center; justify-content: center; color: var(--accent); font-size: 1.8rem; }
+        .metric-card-data h4 { font-size: 0.95rem; color: var(--text-muted); font-weight: 700; }
+        .metric-card-data p { font-size: 2.2rem; font-weight: 900; color: #fff; margin-top: 2px; }
+
+        .table-viewport-card { background: rgba(15, 27, 53, 0.75); border: 1px solid var(--border-glass); border-radius: var(--border-radius); padding: 2.5rem; overflow-x: auto; box-shadow: var(--shadow-premium); backdrop-filter: blur(20px); }
+        .table-view-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 2rem; }
+        .admin-table { width: 100%; border-collapse: collapse; text-align: right; min-width: 600px; }
+        .admin-table th, .admin-table td { padding: 16px; border-bottom: 1px solid var(--border-glass); font-size: 1rem; }
+        .admin-table th { color: var(--text-muted); font-weight: 700; background: rgba(0,0,0,0.15); }
+        .admin-table tr:hover td { background: rgba(255,255,255,0.02); }
+        .row-action-btn { background:none; border:none; cursor:pointer; font-size:1.1rem; }
+
+        .drag-drop-box {
+            border: 2px dashed rgba(244,162,97,0.3); border-radius: var(--border-radius); padding: 3.5rem 2rem;
+            text-align: center; cursor: pointer; transition: var(--transition-smooth); background: var(--primary); color: var(--text-muted);
+        }
+        .drag-drop-box:hover, .drag-drop-box.dragover { border-color: var(--accent); color: #fff; background: rgba(244,162,97,0.02); }
+        .drag-drop-box i { font-size: 3.5rem; margin-bottom: 1.2rem; color: var(--accent); }
+
+        /* ===== TOAST NOTIFICATIONS ===== */
+        .toast-system-container { position: fixed; bottom: 40px; left: 40px; display: flex; flex-direction: column; gap: 12px; z-index: 3000; }
+        .toast-notification {
+            background: #0f1b35; border-right: 5px solid var(--accent); color: #fff; padding: 18px 28px;
+            border-radius: 12px; font-weight: 700; box-shadow: var(--shadow-premium); display: flex; align-items: center; gap: 14px;
+            animation: toastIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards; font-size: 1.05rem;
+        }
+        @keyframes toastIn { from { transform: translateX(-130%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+
+        /* ===== CART OVERLAY SLIDE ===== */
+        .cart-flyout-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(2,4,8,0.85); backdrop-filter: blur(10px); z-index: 1500; display: none; }
+        .cart-flyout-panel {
+            position: fixed; top: 0; left: -480px; width: 460px; height: 100%; background: #060c18; border-right: 1px solid var(--border-glass);
+            z-index: 1600; padding: 3rem 2.5rem; display: flex; flex-direction: column; box-shadow: var(--shadow-premium); transition: left 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .cart-flyout-panel.active { left: 0; }
+        .cart-panel-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2.5rem; border-bottom: 1px solid var(--border-glass); padding-bottom: 1.2rem; }
+        .cart-panel-header h2 { font-size: 1.8rem; color: #fff; font-weight: 800; }
+        .close-panel-trigger { background: transparent; border: none; color: var(--text-muted); font-size: 2.2rem; cursor: pointer; transition: 0.3s; }
+        .close-panel-trigger:hover { color: #fff; }
+        
+        .cart-items-scrollbox { flex-grow: 1; overflow-y: auto; margin-bottom: 2rem; }
+        .cart-hardware-row { display: flex; gap: 18px; background: var(--primary-light); padding: 1.2rem; border-radius: 16px; margin-bottom: 1.2rem; border: 1px solid var(--border-glass); align-items: center; }
+        .cart-row-img { width: 75px; height: 75px; background: #fff; border-radius: 10px; padding: 6px; object-fit: contain; }
+        .cart-row-meta { flex-grow: 1; }
+        .cart-row-meta h4 { font-size: 1.1rem; color: #fff; margin-bottom: 5px; font-weight: 800; }
+        .cart-row-meta p { font-size: 1rem; color: var(--accent); font-weight: 700; }
+        .cart-row-qty-ctrl { display: flex; align-items: center; gap: 12px; margin-top: 10px; }
+        .qty-adjust-btn { width: 28px; height: 28px; border-radius: 8px; background: var(--primary); border: 1px solid var(--border-glass); color: #fff; font-weight: 700; cursor: pointer; }
+        .cart-row-delete { background: transparent; border: none; color: var(--accent-dark); cursor: pointer; font-size: 1.2rem; margin-right: auto; }
+
+        .cart-checkout-summary { border-top: 1px solid var(--border-glass); padding-top: 2rem; }
+        .summary-row-total { display: flex; justify-content: space-between; font-size: 1.5rem; font-weight: 900; color: #fff; margin-bottom: 2rem; }
+
+        .modal-blur-window { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(2,4,8,0.85); backdrop-filter: blur(15px); z-index: 2500; display: none; align-items: center; justify-content: center; padding: 25px; }
+        .modal-premium-body { background: #060c18; border: 1px solid var(--border-glass); border-radius: var(--border-radius); max-width: 850px; width: 100%; padding: 3rem; position: relative; box-shadow: var(--shadow-premium); }
+        .modal-close-abs { position: absolute; top: 25px; left: 25px; font-size: 2.2rem; color: var(--text-muted); cursor: pointer; }
+
+        .faq-wrapper { max-width: 950px; margin: 0 auto 6rem; display: flex; flex-direction: column; gap: 1.2rem; }
+        .faq-accordion-item { background: var(--primary-light); border: 1px solid var(--border-glass); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-premium); }
+        .faq-trigger-tab { padding: 1.4rem 2.2rem; display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-weight: 800; font-size: 1.15rem; }
+        .faq-content-pane { padding: 0 2.2rem; max-height: 0; overflow: hidden; transition: var(--transition-smooth); color: var(--text-muted); font-size: 1.05rem; }
+        .faq-accordion-item.active .faq-content-pane { padding: 1.4rem 2.2rem; max-height: 220px; border-top: 1px solid var(--border-glass); }
+
+        /* ===== PREMIUM WHATSAPP FLOATING SYSTEM ===== */
+        .whatsapp-floating-btn {
+            position: fixed; bottom: 35px; right: 35px; background: var(--whatsapp-green);
+            color: #fff; width: 65px; height: 65px; border-radius: 50%; display: flex;
+            align-items: center; justify-content: center; font-size: 2.2rem; z-index: 1900;
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4), 0 0 0 0px rgba(37, 211, 102, 0.5);
+            text-decoration: none; cursor: pointer; transition: var(--transition-smooth);
+            animation: whatsappEntrance 1s ease-out, whatsappPulse 2s infinite;
+        }
+        .whatsapp-floating-btn:hover { transform: scale(1.1) rotate(8deg); box-shadow: 0 12px 35px rgba(37, 211, 102, 0.7); color: #fff; }
+        
+        .whatsapp-tooltip {
+            position: absolute; right: 80px; background: #0f1b35; color: #fff; padding: 8px 16px;
+            border-radius: 8px; font-size: 0.95rem; font-weight: 700; white-space: nowrap;
+            pointer-events: none; opacity: 0; transition: 0.3s; border: 1px solid var(--border-glass); box-shadow: var(--shadow-premium);
+        }
+        .whatsapp-floating-btn:hover .whatsapp-tooltip { opacity: 1; transform: translateX(-5px); }
+
+        @keyframes whatsappEntrance { from { transform: scale(0) rotate(-45deg); opacity: 0; } to { transform: scale(1) rotate(0); opacity: 1; } }
+        @keyframes whatsappPulse { 0% { box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4), 0 0 0 0px rgba(37, 211, 102, 0.5); } 70% { box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4), 0 0 0 15px rgba(37, 211, 102, 0); } 100% { box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4), 0 0 0 0px rgba(37, 211, 102, 0); } }
+
+        footer { background: #010307; border-top: 1px solid var(--border-glass); padding: 6rem 0 2.5rem; color: var(--text-muted); position: relative; z-index: 5; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 3.5rem; margin-bottom: 5rem; }
+        .footer-column h3 { color: #fff; font-size: 1.4rem; margin-bottom: 1.8rem; font-weight: 800; }
+        .footer-column ul { list-style: none; display: flex; flex-direction: column; gap: 1rem; }
+        .footer-column a { color: var(--text-muted); text-decoration: none; transition: 0.3s; font-weight: 600; }
+        .footer-column a:hover { color: var(--accent); padding-right: 6px; }
+        .social-matrix { display: flex; gap: 14px; margin-top: 1.8rem; }
+        .bottom-credits { text-align: center; border-top: 1px solid var(--border-glass); padding-top: 2.5rem; font-size: 0.95rem; font-weight: 600; }
+    </style>
+</head>
+<body>
+
+    <div class="scroll-progress" id="progressBar"></div>
+
+    <a href="https://wa.me/201273953660" target="_blank" class="whatsapp-floating-btn" id="whatsappFloatingBtn">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">تواصل معنا الآن</span>
+    </a>
+
+    <div class="flash-banner" id="flashOfferBanner">
+        <span id="flashOfferText">منصة الفهد المطورة 2026: تم تفعيل موديول إدارة الماركات وحساب أسعار الشحن ديناميكياً لجميع المحافظات!</span>
+        <div class="flash-timer" id="flashTimer">00:00:00</div>
+    </div>
+
+    <header>
+        <div class="container header-content">
+            <a href="#" class="logo-container" onclick="router.navigate('home')">
+                <div class="logo-img"><i class="fa-solid fa-car-burst"></i></div>
+                <div>
+                    <div class="logo-main">EL FAHD</div>
+                    <div class="logo-subtitle">الفهد لإكسسوارات السيارات الفاخرة</div>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li class="nav-item active" data-target="home"><a href="#" onclick="router.navigate('home')"><i class="fa-solid fa-house"></i> الرئيسية</a></li>
+                    <li class="nav-item" data-target="brands"><a href="#" onclick="router.navigate('home'); window.scrollTo(0, document.getElementById('brandsSection').offsetTop - 100);"><i class="fa-solid fa-tags"></i> الماركات</a></li>
+                    <li class="nav-item" data-target="admin"><a href="#" onclick="router.navigate('admin')"><i class="fa-solid fa-shield-halved"></i> الإدارة والتحكم</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <div class="nav-icon-btn" onclick="ui.toggleCart(true)">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <div class="cart-count" id="globalCartCount">0</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="toast-system-container" id="toastContainer"></div>
+
+    <main id="appContainer">
+        
+        <section id="view-home" class="route-view">
+            <div class="hero">
+                <canvas class="hero-canvas" id="heroParticles"></canvas>
+                <div class="container hero-content">
+                    <h1>كل اللي تحتاجه لسيارتك <span>fahd store</span></h1>
+                    <p>المتجر الأول في الشرق الأوسط وشمال أفريقيا المتخصص في توفير وترقية هياكل، فوانيس، وشاشات السيارات الرياضية والفاخرة بأسعار تنافسية.</p>
+                    <a href="#brandsSection" class="btn-premium"><i class="fa-solid fa-gas-pump"></i> استكشاف كتالوج الشركات المصنعة</a>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="search-wrapper">
+                    <div class="search-bar-container">
+                        <i class="fa-solid fa-magnifying-glass" style="align-self:center; color:var(--text-muted); font-size:1.3rem; margin-right:12px;"></i>
+                        <input type="text" id="liveSearchInput" placeholder="ابحث فورياً عن قطع غيار، فوانيس، شاشات أندرويد الذكية..." oninput="ui.handleLiveSearch(this.value)">
+                        <button type="button">البحث الذكي</button>
+                    </div>
+                </div>
+
+                <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:2.5rem; margin-bottom:6rem;">
+                    <div class="brand-premium-card" style="padding:2.5rem; text-align:center;">
+                        <i class="fa-solid fa-microchip" style="font-size:3rem; color:var(--accent); margin-bottom:1.5rem;"></i>
+                        <h3 style="color:#fff; margin-bottom:1rem;">إلكترونيات أصلية</h3>
+                        <p style="color:var(--text-muted); font-size:0.95rem;">شاشات وأنظمة صوتية ذكية مبرمجة ومطابقة لضفيرة المصنع بدون أي تعديل أو قطع للأسلاك.</p>
+                    </div>
+                    <div class="brand-premium-card" style="padding:2.5rem; text-align:center;">
+                        <i class="fa-solid fa-wand-magic-sparkles" style="font-size:3rem; color:var(--accent); margin-bottom:1.5rem;"></i>
+                        <h3 style="color:#fff; margin-bottom:1rem;">تعديل مظهر خارجي</h3>
+                        <p style="color:var(--text-muted); font-size:0.95rem;">طواقم فوانيس ماتريكس، شبكات أمامية رياضية، ومشتتات هواء مصنعة من ألياف الكاربون النقي.</p>
+                    </div>
+                    <div class="brand-premium-card" style="padding:2.5rem; text-align:center;">
+                        <i class="fa-solid fa-certificate" style="font-size:3rem; color:var(--accent); margin-bottom:1.5rem;"></i>
+                        <h3 style="color:#fff; margin-bottom:1rem;">شهادة ضمان معتمدة</h3>
+                        <p style="color:var(--text-muted); font-size:0.95rem;">كافة الإلكترونيات وأنظمة الإضاءة مشمولة بضمان استبدال فوري حقيقي من المركز الرئيسي.</p>
+                    </div>
+                </div>
+
+                <div class="section-header" id="brandsSection">
+                    <h2>اختر ماركة <span>سيارتك المخصصة</span></h2>
+                    <p>تصفح أرقى الإكسسوارات المصممة هندسياً وهيكلياً لكل علامة تجارية عالمية</p>
+                </div>
+                <div class="brands-grid" id="brandsDynamicContainer">
+                    </div>
+                
+                <div class="section-header" style="margin-top:7rem;">
+                    <h2>الأسئلة المتكررة <span>والدعم الفني</span></h2>
+                    <p>كل ما تود معرفته عن خدمات الفهد لزينة وإكسسوارات السيارات</p>
+                </div>
+                <div class="faq-wrapper">
+                    <div class="faq-accordion-item">
+                        <div class="faq-trigger-tab" onclick="ui.toggleFaq(this)">هل يتوفر تركيب للإكسسوارات والشاشات بعد الشراء؟ <i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="faq-content-pane">نعم، نوفر خدمة التركيب والبرمجة الاحترافية داخل مركزنا الرئيسي بالقاهرة، أو يمكننا توجيهك لأقرب فني معتمد تابع لنا في محافظتك.</div>
+                    </div>
+                    <div class="faq-accordion-item">
+                        <div class="faq-trigger-tab" onclick="ui.toggleFaq(this)">ما هي سياسة الاستبدال والاسترجاع؟ <i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="faq-content-pane">يحق للعميل استبدال أو استرجاع المنتج خلال 14 يوماً من تاريخ الاستلام بشرط عدم فتح العبوة أو تركيب القطعة بالسيارة ووجود فاتورة الشراء الأصلية.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="view-catalog" class="route-view catalog-layout">
+            <div class="container">
+                <button class="btn-premium" style="background:rgba(255,255,255,0.05); color:#fff; border:1px solid var(--border-glass); margin-bottom:2.5rem;" onclick="router.navigate('home')">
+                    <i class="fa-solid fa-arrow-right"></i> العودة للماركات الرئيسية
+                </button>
+                <div id="catalogBannerPlaceholder"></div>
+                
+                <div class="filter-control-panel">
+                    <div class="filter-box">
+                        <label>تصفية وتحديد الفئة المطلوبة</label>
+                        <select id="filterCategorySelect" onchange="ui.applyCatalogFilters()">
+                            <option value="all">كل المعروضات والإكسسوارات</option>
+                            <option value="إلكترونيات">إلكترونيات وشاشات</option>
+                            <option value="إضاءة">أنظمة إضاءة وليد</option>
+                            <option value="خارجي">كماليات ومظهر خارجي</option>
+                            <option value="داخلي">إكسسوارات داخلية وراحة</option>
+                        </select>
+                    </div>
+                    <div class="filter-box">
+                        <label>الحد الأقصى للميزانية (<span id="priceMaxLabel">15000</span> ج.م)</label>
+                        <input type="range" id="filterPriceRange" min="0" max="15000" step="250" value="15000" oninput="document.getElementById('priceMaxLabel').innerText=this.value; ui.applyCatalogFilters();">
+                    </div>
+                </div>
+
+                <div class="products-showcase-wrapper" id="catalogProductsContainer">
+                    </div>
+            </div>
+        </section>
+
+        <section id="view-checkout" class="route-view checkout-layout">
+            <div class="container">
+                <div class="section-header">
+                    <h2>إنهاء حجز <span>طلبك الفوري</span></h2>
+                    <p>يرجى تعبئة الحقول المطلوبة لتأكيد تسليم الطلب إلى شركة الشحن فورياً</p>
+                </div>
+                <div class="checkout-grid-split">
+                    <div class="billing-card-pane" id="checkoutFormCard">
+                        
+                        <div class="loading-submit-overlay" id="checkoutSubmitLoader">
+                            <div class="spinner-loader"></div>
+                            <h3 style="color:var(--accent);">جاري إدراج وحجز طلبيتك برمجياً...</h3>
+                        </div>
+
+                        <h3><i class="fa-solid fa-truck-ramp-box" style="color:var(--accent);"></i> استمارة العميل وموقع التوصيل</h3>
+                        <form id="checkoutForm" onsubmit="ui.processOrderDispatch(event)">
+                            <div class="billing-form-group">
+                                <label>اسم المستلم الثلاثي *</label>
+                                <input type="text" required id="orderClientName" placeholder="مثال: أحمد محمد فهد">
+                            </div>
+                            <div class="billing-form-group">
+                                <label>رقم الهاتف المفعل (11 رقم يبدأ بـ 01) *</label>
+                                <input type="tel" required id="orderClientPhone" placeholder="مثال: 01273953660">
+                            </div>
+                            
+                            <div class="billing-form-group">
+                                <label>المحافظة التابع لها *</label>
+                                <div class="searchable-select-wrapper">
+                                    <input type="text" readonly required id="orderClientGovInput" class="search-dropdown-input" placeholder="اضغط لاختيار المحافظة وحساب الشحن..." onclick="ui.toggleGovSearchDropdown(event)">
+                                    <i class="fa-solid fa-chevron-down" style="position:absolute; left:15px; top:18px; color:var(--text-muted); pointer-events:none;"></i>
+                                    <ul class="searchable-dropdown-list" id="govSearchDropdownList">
+                                        </ul>
+                                </div>
+                            </div>
+
+                            <div class="billing-form-group">
+                                <label>العنوان بالتفصيل الممل (المنطقة، الشارع، علامة مميزة) *</label>
+                                <input type="text" required id="orderClientAddress" placeholder="مثال: شبرا مصر، شارع أحمد حلمي، بجوار المجمع التجاري">
+                            </div>
+                            <button type="submit" class="btn-premium" style="width:100%; margin-top:2rem; justify-content:center;">إرسال وحجز الطلب آلياً</button>
+                        </form>
+                    </div>
+                    <div class="billing-card-pane" style="height: fit-content;">
+                        <h3>ملخص الطلبية</h3>
+                        <div id="checkoutSummaryItems"></div>
+                        
+                        <div style="border-top: 1px solid var(--border-glass); margin-top: 1.5rem; padding-top: 1.5rem; display:flex; flex-direction:column; gap:10px;">
+                            <div style="display:flex; justify-content:space-between; color:var(--text-muted);">
+                                <span>إجمالي المنتجات:</span>
+                                <span id="checkoutProductsSubtotal">0 ج.م</span>
+                            </div>
+                            <div style="display:flex; justify-content:space-between; color:var(--text-muted);">
+                                <span>تكلفة الشحن لـ (<span id="checkoutShippingGovName">لم تحدد</span>):</span>
+                                <span id="checkoutShippingCostLabel">0 ج.م</span>
+                            </div>
+                        </div>
+
+                        <div class="summary-row-total" style="margin-top:1.5rem; border-top:1px solid var(--border-glass); padding-top:1.5rem;">
+                            <span>الإجمالي الكلي:</span>
+                            <span id="checkoutSummaryTotal" style="color:var(--accent);">0 ج.م</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="view-admin" class="route-view admin-dashboard-layout">
+            <div class="container">
+                <div id="adminAuthBarrier" class="billing-card-pane" style="max-width:550px; margin:5rem auto;">
+                    <h3 style="text-align:center;"><i class="fa-solid fa-lock" style="color:var(--accent);"></i> بوابة التحكم الإدارية المصادق عليها</h3>
+                    <div class="billing-form-group">
+                        
+                        <input type="password" id="adminPasskeycode" placeholder="أدخل رمز المرور لفتح البيانات">
+                    </div>
+                    <button type="button" class="btn-premium" style="width:100%; justify-content:center;" onclick="admin.verifyAccess()">تسجيل الدخول للنظام</button>
+                </div>
+
+                <div id="adminAuthenticatedWorkspace" class="admin-sidebar-grid" style="display: none;">
+                    <aside class="admin-nav-sidebar">
+                        <ul>
+                            <li class="admin-sidebar-link active" id="link-metrics" onclick="admin.switchTab('metrics')"><i class="fa-solid fa-chart-line"></i> الإحصائيات العامة</li>
+                            <li class="admin-sidebar-link" id="link-shipping-settings" onclick="admin.switchTab('shipping-settings')"><i class="fa-solid fa-truck-fast"></i> إدارة أسعار الشحن</li>
+                            <li class="admin-sidebar-link" id="link-add-brand" onclick="admin.switchTab('add-brand')"><i class="fa-solid fa-folder-plus"></i> إضافة ماركة سيارات</li>
+                            <li class="admin-sidebar-link" id="link-manage-brands" onclick="admin.switchTab('manage-brands')"><i class="fa-solid fa-tags"></i> إدارة وقائمة الماركات</li>
+                            <li class="admin-sidebar-link" id="link-add-product" onclick="admin.switchTab('add-product')"><i class="fa-solid fa-box-open"></i> إضافة منتج جديد</li>
+                            <li class="admin-sidebar-link" id="link-manage-products" onclick="admin.switchTab('manage-products')"><i class="fa-solid fa-boxes-stacked"></i> إدارة المخزون الفعلي</li>
+                            <li class="admin-sidebar-link" id="link-orders" onclick="admin.switchTab('orders')"><i class="fa-solid fa-truck-moving"></i> طلبيات شحن العملاء</li>
+                        </ul>
+                    </aside>
+                    <div class="admin-content-window">
+                        
+                        <div id="adminTab-metrics" class="admin-subview">
+                            <div class="stats-dashboard-matrix">
+                                <div class="metric-matrix-card">
+                                    <div class="metric-card-icon"><i class="fa-solid fa-copyright"></i></div>
+                                    <div class="metric-card-data"><h4>إجمالي الماركات</h4><p id="statTotalBrands">0</p></div>
+                                </div>
+                                <div class="metric-matrix-card">
+                                    <div class="metric-card-icon"><i class="fa-solid fa-cubes"></i></div>
+                                    <div class="metric-card-data"><h4>إجمالي المنتجات</h4><p id="statTotalProducts">0</p></div>
+                                </div>
+                                <div class="metric-matrix-card">
+                                    <div class="metric-card-icon"><i class="fa-solid fa-receipt"></i></div>
+                                    <div class="metric-card-data"><h4>الطلبات الحالية</h4><p id="statTotalOrders">0</p></div>
+                                </div>
+                                <div class="metric-matrix-card">
+                                    <div class="metric-matrix-card-inner" style="display:flex; flex-direction:column;">
+                                        <div style="display:flex; align-items:center; gap:15px;">
+                                            <div class="metric-card-icon"><i class="fa-solid fa-wallet"></i></div>
+                                            <div class="metric-card-data"><h4>عوائد المبيعات الكلية</h4><p id="statTotalRevenue" style="font-size:1.6rem;">0 ج.م</p></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="adminTab-shipping-settings" class="admin-subview" style="display: none;">
+                            <div class="table-viewport-card">
+                                <h3>التحكم وتعديل أسعار شحن المحافظات المصرية</h3>
+                                <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:1.5rem;">يمكنك تعديل سعر أي محافظة وحفظ التحديث فورا في النظام السحابي والمحلي للموقع.</p>
+                                <table class="admin-table">
+                                    <thead>
+                                        <tr>
+                                            <th>اسم المحافظة</th>
+                                            <th>سعر الشحن الحالي (ج.م)</th>
+                                            <th>تحديث السعر الفوري</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="adminShippingTableBody">
+                                        </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div id="adminTab-add-brand" class="admin-subview" style="display: none;">
+                            <div class="billing-card-pane">
+                                <h3 id="brandFormTitle">إضافة علامة تجارية (ماركة سيارات) جديدة في الكتالوج</h3>
+                                <form id="brandCreationForm" onsubmit="admin.handleCreateBrand(event)">
+                                    <input type="hidden" id="editBrandId">
+                                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:2rem;">
+                                        <div class="billing-form-group">
+                                            <label>اسم الماركة بالكامل (مثال: مرسيدس بنز) *</label>
+                                            <input type="text" required id="newBrandName">
+                                        </div>
+                                        <div class="billing-form-group">
+                                            <label>تصنيف/فئة العلامة (فارهة، رياضية، اقتصادية) *</label>
+                                            <input type="text" required id="newBrandCategory" placeholder="مثال: سيارات فارهة">
+                                        </div>
+                                    </div>
+                                    <div class="billing-form-group">
+                                        <label>وصف مختصر للعلامة والمنتجات التابعة لها *</label>
+                                        <textarea id="newBrandDesc" rows="3" required></textarea>
+                                    </div>
+                                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:2rem;">
+                                        <div class="billing-form-group">
+                                            <label>رابط شعار الماركة الرسمي Logo URL (اختياري)</label>
+                                            <input type="url" id="newBrandLogoUrl" placeholder="https://example.com/logo.png">
+                                        </div>
+                                        <div class="billing-form-group">
+                                            <label>رابط صورة الغلاف Banner URL (اختياري)</label>
+                                            <input type="url" id="newBrandCoverUrl" placeholder="https://example.com/banner.jpg">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="billing-form-group">
+                                        <label>أو قم بسحب وإفلات صورة شعار الماركة من جهازك مباشرة:</label>
+                                        <div class="drag-drop-box" id="brandDragDropZone">
+                                            <i class="fa-solid fa-file-image"></i>
+                                            <p>اسحب ملف الشعار وأفلته هنا أو انقر لاختيار ملف محلي فوري</p>
+                                            <input type="file" id="brandFileInput" accept="image/*" style="display:none;">
+                                            <div id="brandImagePreviewContainer" style="margin-top:15px; display:none;"><img id="brandUploadedImagePreview" src="" style="max-height:110px; border-radius:10px;"></div>
+                                        </div>
+                                    </div>
+
+                                    <button type="submit" class="btn-premium" style="width:100%; justify-content:center; margin-top:2rem;">حفظ وتأكيد الماركة بشكل فوري</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div id="adminTab-manage-brands" class="admin-subview" style="display: none;">
+                            <div class="table-viewport-card">
+                                <h3>العلامات التجارية والماركات النشطة حالياً</h3>
+                                <table class="admin-table" style="margin-top:1.5rem;">
+                                    <thead>
+                                        <tr>
+                                            <th>الشعار</th>
+                                            <th>اسم الماركة</th>
+                                            <th>التصنيف والفئة</th>
+                                            <th>الوصف</th>
+                                            <th>الإجراءات والعمليات</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="adminBrandsTableBody"></tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div id="adminTab-add-product" class="admin-subview" style="display: none;">
+                            <div class="billing-card-pane">
+                                <h3>إدراج منتج جديد وتخصيصه للماركة التابعة</h3>
+                                <form id="productCreationForm" onsubmit="admin.handleCreateProduct(event)">
+                                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:2rem;">
+                                        <div class="billing-form-group">
+                                            <label>اسم المنتج التجاري بالكامل *</label>
+                                            <input type="text" required id="newProdName">
+                                        </div>
+                                        <div class="billing-form-group">
+                                            <label>تخصيص وربط بالماركة المستهدفة *</label>
+                                            <select required id="newProdBrand"></select>
+                                        </div>
+                                    </div>
+                                    <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:2rem;">
+                                        <div class="billing-form-group">
+                                            <label>السعر الفعلي الحالي (ج.م) *</label>
+                                            <input type="number" required id="newProdPrice">
+                                        </div>
+                                        <div class="billing-form-group">
+                                            <label>السعر الأصلي قبل الخصم (إن وجد)</label>
+                                            <input type="number" id="newProdOldPrice">
+                                        </div>
+                                        <div class="billing-form-group">
+                                            <label>فئة ونوع الإكسسوار الأساسية *</label>
+                                            <select required id="newProdCategory">
+                                                <option value="إلكترونيات">إلكترونيات وشاشات</option>
+                                                <option value="إضاءة">أنظمة إضاءة وليد</option>
+                                                <option value="خارجي">كماليات ومظهر خارجي</option>
+                                                <option value="داخلي">إكسسوارات داخلية وراحة</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="billing-form-group">
+                                        <label>الوصف الفني التفصيلي للمنتج ومزاياه وطريقة تركيبه *</label>
+                                        <textarea id="newProdDesc" rows="4" required></textarea>
+                                    </div>
+                                    <div class="billing-form-group">
+                                        <label>رابط صورة المنتج المباشر المرفوع مسبقاً</label>
+                                        <input type="url" id="newProdImgUrl" placeholder="https://example.com/image.jpg">
+                                    </div>
+                                    
+                                    <div class="billing-form-group">
+                                        <label>أو ارفع صورة المنتج فورياً من جهازك المحلي بالسحب والإفلات:</label>
+                                        <div class="drag-drop-box" id="productDragDropZone">
+                                            <i class="fa-solid fa-cloud-arrow-up"></i>
+                                            <p>اسحب صورة المنتج أو تصفح ملفات جهازك لتوليد تشفير الميديا الفوري</p>
+                                            <input type="file" id="productFileInput" accept="image/*" style="display:none;">
+                                            <div id="productImagePreviewContainer" style="margin-top:15px; display:none;"><img id="productUploadedImagePreview" src="" style="max-height:110px; border-radius:10px;"></div>
+                                        </div>
+                                    </div>
+
+                                    <button type="submit" class="btn-premium" style="width:100%; justify-content:center; margin-top:2rem;">تأكيد وإدراج المنتج الفوري</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div id="adminTab-manage-products" class="admin-subview" style="display: none;">
+                            <div class="table-viewport-card">
+                                <div class="table-view-header">
+                                    <h3>المخزون والكتالوج الفعلي المباشر</h3>
+                                    <button class="btn-premium" style="padding:10px 20px; font-size:0.95rem;" onclick="admin.exportToExcel()">تصدير مخزون المنتجات كـ Excel CSV</button>
+                                </div>
+                                <table class="admin-table">
+                                    <thead>
+                                        <tr>
+                                            <th>الصورة المرجعية</th>
+                                            <th>اسم القطعة</th>
+                                            <th>العلامة المرتبطة</th>
+                                            <th>السعر الفعلي</th>
+                                            <th>فئة القطعة</th>
+                                            <th>التحكم والعمليات</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="adminProductsTableBody"></tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div id="adminTab-orders" class="admin-subview" style="display: none;">
+                            <div class="table-viewport-card">
+                                <h3>سجلات شحن وطلبيات زبائن متجر الفهد</h3>
+                                <table class="admin-table" style="margin-top:1.5rem;">
+                                    <thead>
+                                        <tr>
+                                            <th>معرف الطلبية</th>
+                                            <th>اسم العميل</th>
+                                            <th>رقم الاتصال</th>
+                                            <th>المحافظة</th>
+                                            <th>قيمة الفاتورة</th>
+                                            <th>حالة التوصيل الحالية</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="adminOrdersTableBody"></tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="cart-flyout-overlay" id="cartOverlay" onclick="ui.toggleCart(false)"></div>
+    <div class="cart-flyout-panel" id="cartSidebar">
+        <div class="cart-panel-header">
+            <h2>سلة التسوق الخاصة بك</h2>
+            <button class="close-panel-trigger" onclick="ui.toggleCart(false)">&times;</button>
+        </div>
+        <div class="cart-items-scrollbox" id="cartItemsContainer"></div>
+        <div class="cart-checkout-summary">
+            <div class="summary-row-total">
+                <span>الإجمالي التقديري:</span>
+                <span id="cartPanelTotal">0 ج.م</span>
+            </div>
+            <button class="btn-premium" style="width:100%; justify-content:center;" onclick="ui.proceedToCheckout()">الانتقال الفوري لبيانات الشحن</button>
+        </div>
+    </div>
+
+    <div class="modal-blur-window" id="quickViewModal">
+        <div class="modal-premium-body" id="quickViewContent"></div>
+    </div>
+
+    <div class="modal-blur-window" id="orderConfirmationModal" style="display:none; z-index:2600;">
+        <div class="modal-premium-body" style="max-width:550px; text-align:center;">
+            <i class="fa-solid fa-circle-check" style="font-size:4.5rem; color:var(--whatsapp-green); margin-bottom:1.5rem;"></i>
+            <h2 style="color:#fff; margin-bottom:1rem;">تم حجز وتسجيل طلبك بنجاح!</h2>
+            <p style="color:var(--text-muted); margin-bottom:2rem; font-size:1.1rem;">معرف الطلب هو: <strong id="modalOrderId" style="color:var(--accent);"></strong>. لتسريع عملية تأكيد الشحن والتواصل المباشر مع الفنيين، اضغط على الزر بالأسفل للإرسال الفوري لبيانات الفاتورة على الواتساب.</p>
+            
+            <div style="display:flex; flex-direction:column; gap:12px;">
+                <a href="#" id="modalSendWhatsappBtn" target="_blank" class="btn-premium" style="background:var(--whatsapp-green); color:#fff; justify-content:center; box-shadow:0 8px 25px rgba(37,211,102,0.3);">
+                    <i class="fa-brands fa-whatsapp" style="font-size:1.4rem;"></i> إرسال تفاصيل الفاتورة عبر واتساب
+                </a>
+                <button class="btn-premium" style="background:rgba(255,255,255,0.05); color:#fff; border:1px solid var(--border-glass); justify-content:center;" onclick="document.getElementById('orderConfirmationModal').style.display='none'">
+                    إغلاق والعودة للرئيسية
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-column">
+                <h3>إمبراطورية الفهد للسيارات</h3>
+                <p>نعمل بشغف لا ينقطع من أجل تزويد سياراتكم بأحدث أنظمة التعديل الضوئي والبرمجي لتتفرد بحضورك في كل طريق تسلكه.</p>
+                <div class="social-matrix">
+                    <a href="https://wa.me/201273953660" target="_blank" class="nav-icon-btn"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" class="nav-icon-btn"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="nav-icon-btn"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>الفئات المفضلة</h3>
+                <ul>
+                    <li><a href="#" onclick="router.navigate('home')">شاشات أندرويد الذكية</a></li>
+                    <li><a href="#" onclick="router.navigate('home')">أنظمة إضاءة ليد الماتريكس</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>العناوين والدعم الفني المباشر</h3>
+                <p><i class="fa-solid fa-location-dot" style="color:var(--accent); margin-left:8px;"></i> جمهورية مصر العربية، القاهرة، المجمع التجاري لزينة السيارات الفاخرة</p>
+                <p style="margin-top:12px;"><i class="fa-solid fa-phone" style="color:var(--accent); margin-left:8px;"></i> +20 12 73953660</p>
+            </div>
+        </div>
+        <div class="bottom-credits">
+            <p>&copy; 2026 جميع الحقوق محفوظة لـ الفهد لإكسسوارات السيارات | تم التحديث الهيكلي ومطابقة مصفوفة الشحن الوطنية بنجاح</p>
+        </div>
+    </footer>
+
+    <script>
+        // CORE INITIAL PRE-SEEDED CONFIGURATIONS FOR THE INTEGRATED CLIENT STORAGE
+        const INITIAL_MOCK_BRANDS = [
+            { id: "mercedes", name: "مرسيدس بنز", category: "سيارات فارهة", desc: "كماليات وأجهزة الفئة الفاخرة لسيارات مرسيدس.", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Mercedes-Benz_Logo_2010.svg/1024px-Mercedes-Benz_Logo_2010.svg.png", cover: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=1200" },
+            { id: "bmw", name: "بي إم دبليو", category: "سيارات رياضية", desc: "إكسسوارات وهياكل الطابع الرياضي القوي إم باور لسيارات BMW.", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/BMW.svg/1024px-BMW.svg.png", cover: "https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=1200" },
+            { id: "audi", name: "أودي", category: "سيارات فارهة", desc: "أنظمة الإضاءة المتطورة والقطع الهيكلية الحصرية لأودي.", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Audi-Logo_2016.svg/1024px-Audi-Logo_2016.svg.png", cover: "https://images.unsplash.com/photo-1610463974534-192a6c867252?q=80&w=1200" }
+        ];
+
+        const INITIAL_MOCK_PRODUCTS = [
+            { id: "p1", name: "شاشة أندرويد 10 بوصة 4K هيدروليك", brand: "mercedes", price: 6200, oldPrice: 7500, category: "إلكترونيات", desc: "أحدث إصدارات الشاشات الذكية المتوافقة بالكامل مع ضفيرة سيارات مرسيدس بنز مع معالج ثماني النواة ورام 4 جيجا بايت.", img: "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=600", rating: 5 },
+            { id: "p2", name: "طقم ليد داخلي محيطي Ambient Light أمبيانت", brand: "bmw", price: 1800, oldPrice: 2400, category: "إضاءة", desc: "ألياف ضوئية فائقة الدقة يتم التحكم بها بالكامل عبر تطبيق الموبايل بأكثر من 64 مليون لون ديناميكي.", img: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=600", rating: 4 }
+        ];
+
+        // EXTRACTED PRECISE DATA MATRIX FROM THE SUBMITTED RATE IMAGE (27 Governorates mapped with exact localized shipping fees)
+        const INITIAL_EGYPT_SHIPPING_FARES = [
+            { id: "cairo", name: "القاهرة", fee: 60 },
+            { id: "giza", name: "الجيزة", fee: 60 },
+            { id: "alex", name: "الإسكندرية", fee: 80 },
+            { id: "qalyubia", name: "القليوبية", fee: 70 },
+            { id: "sharqia", name: "الشرقية", fee: 80 },
+            { id: "gharbia", name: "الغربية", fee: 80 },
+            { id: "monufia", name: "المنوفية", fee: 80 },
+            { id: "beheira", name: "البحيرة", fee: 85 },
+            { id: "kafr_el_sheikh", name: "كفر الشيخ", fee: 85 },
+            { id: "dakahlia", name: "الدقهلية", fee: 80 },
+            { id: "damietta", name: "دمياط", fee: 85 },
+            { id: "port_said", name: "بورسعيد", fee: 85 },
+            { id: "ismailia", name: "الإسماعيلية", fee: 80 },
+            { id: "suez", name: "السويس", fee: 80 },
+            { id: "fayoum", name: "الفيوم", fee: 85 },
+            { id: "beni_suef", name: "بني سويف", fee: 85 },
+            { id: "minya", name: "المنيا", fee: 90 },
+            { id: "asiut", name: "أسيوط", fee: 95 },
+            { id: "sohag", name: "سوهاج", fee: 100 },
+            { id: "qena", name: "قنا", fee: 110 },
+            { id: "luxor", name: "الأقصر", fee: 110 },
+            { id: "aswan", name: "أسوان", fee: 120 },
+            { id: "red_sea", name: "البحر الأحمر", fee: 120 },
+            { id: "new_valley", name: "الوادي الجديد", fee: 130 },
+            { id: "matrouh", name: "مطروح", fee: 110 },
+            { id: "north_sinai", name: "شمال سيناء", fee: 130 },
+            { id: "south_sinai", name: "جنوب سيناء", fee: 130 }
+        ];
+
+        class DatabaseDriver {
+            constructor() {
+                if(!localStorage.getItem('fahd_brands')) localStorage.setItem('fahd_brands', JSON.stringify(INITIAL_MOCK_BRANDS));
+                if(!localStorage.getItem('fahd_products')) localStorage.setItem('fahd_products', JSON.stringify(INITIAL_MOCK_PRODUCTS));
+                if(!localStorage.getItem('fahd_cart')) localStorage.setItem('fahd_cart', JSON.stringify([]));
+                if(!localStorage.getItem('fahd_orders')) localStorage.setItem('fahd_orders', JSON.stringify([]));
+                if(!localStorage.getItem('fahd_wishlist')) localStorage.setItem('fahd_wishlist', JSON.stringify([]));
+                if(!localStorage.getItem('fahd_shipping')) localStorage.setItem('fahd_shipping', JSON.stringify(INITIAL_EGYPT_SHIPPING_FARES));
+            }
+            get brands() { return JSON.parse(localStorage.getItem('fahd_brands')); }
+            get products() { return JSON.parse(localStorage.getItem('fahd_products')); }
+            get cart() { return JSON.parse(localStorage.getItem('fahd_cart')); }
+            get orders() { return JSON.parse(localStorage.getItem('fahd_orders')); }
+            get wishlist() { return JSON.parse(localStorage.getItem('fahd_wishlist')); }
+            get shipping() { return JSON.parse(localStorage.getItem('fahd_shipping')); }
+            
+            save(key, data) { localStorage.setItem(`fahd_${key}`, JSON.stringify(data)); }
+        }
+        const db = new DatabaseDriver();
+
+        // ROUTER ENGINE
+        class RouterEngine {
+            constructor() { this.views = document.querySelectorAll('.route-view'); }
+            navigate(viewId) {
+                this.views.forEach(v => v.style.display = 'none');
+                const targetView = document.getElementById(`view-${viewId}`);
+                if(targetView) targetView.style.display = 'block';
+                document.querySelectorAll('.nav-item').forEach(item => {
+                    item.classList.remove('active');
+                    if(item.getAttribute('data-target') === viewId) item.classList.add('active');
+                });
+                window.scrollTo({top: 0, behavior: 'smooth'});
+            }
+        }
+        let router;
+
+        // FRONT END UI VIEW CONTROLLER
+        class CarAccessoriesUI {
+            constructor() {
+                this.initHomeBrands();
+                this.updateCartCount();
+                this.initHeroCanvas();
+                this.initFlashTimer();
+                this.initSearchableGovernoratesDropdown();
+                this.currentBrandContext = null;
+                this.selectedShippingGovFee = 0;
+                this.selectedShippingGovName = "";
+
+                // Global event handler to dismiss searchable gov dropdown
+                document.addEventListener('click', () => {
+                    const dd = document.getElementById('govSearchDropdownList');
+                    if(dd) dd.style.display = 'none';
+                });
+            }
+
+            initHomeBrands() {
+                const container = document.getElementById('brandsDynamicContainer');
+                if(!container) return;
+                container.innerHTML = '';
+                db.brands.forEach(brand => {
+                    const fallbackImg = "https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?q=80&w=400";
+                    const el = document.createElement('div');
+                    el.className = 'brand-premium-card';
+                    el.onclick = () => this.openBrandCatalog(brand.id);
+                    el.innerHTML = `
+                        <div class="brand-img-wrap"><img src="${brand.logo || fallbackImg}" alt="${brand.name}"></div>
+                        <div class="brand-premium-meta">${brand.name}</div>
+                    `;
+                    container.appendChild(el);
+                });
+            }
+
+            initSearchableGovernoratesDropdown() {
+                const listContainer = document.getElementById('govSearchDropdownList');
+                if(!listContainer) return;
+                listContainer.innerHTML = '';
+                
+                db.shipping.forEach(gov => {
+                    const li = document.createElement('li');
+                    li.innerText = gov.name;
+                    li.onclick = (e) => {
+                        e.stopPropagation();
+                        this.selectGovItem(gov);
+                    };
+                    listContainer.appendChild(li);
+                });
+            }
+
+            toggleGovSearchDropdown(e) {
+                e.stopPropagation();
+                const dd = document.getElementById('govSearchDropdownList');
+                dd.style.display = (dd.style.display === 'block') ? 'none' : 'block';
+            }
+
+            selectGovItem(gov) {
+                this.selectedShippingGovFee = gov.fee;
+                this.selectedShippingGovName = gov.name;
+                
+                document.getElementById('orderClientGovInput').value = gov.name;
+                document.getElementById('govSearchDropdownList').style.display = 'none';
+                
+                // Trigger dynamic recacluation of checkout metrics
+                this.recalculateCheckoutTotals();
+            }
+
+            recalculateCheckoutTotals() {
+                let productsSubtotal = 0;
+                db.cart.forEach(cItem => {
+                    const prod = db.products.find(p => p.id === cItem.id);
+                    if(prod) productsSubtotal += (prod.price * cItem.qty);
+                });
+
+                document.getElementById('checkoutProductsSubtotal').innerText = `${productsSubtotal} ج.م`;
+                document.getElementById('checkoutShippingGovName').innerText = this.selectedShippingGovName || "لم تحدد";
+                document.getElementById('checkoutShippingCostLabel').innerText = `${this.selectedShippingGovFee} ج.م`;
+                
+                const grandTotal = productsSubtotal + this.selectedShippingGovFee;
+                document.getElementById('checkoutSummaryTotal').innerText = `${grandTotal} ج.م`;
+            }
+
+            openBrandCatalog(brandId) {
+                this.currentBrandContext = brandId;
+                const brand = db.brands.find(b => b.id === brandId);
+                const bannerPlaceholder = document.getElementById('catalogBannerPlaceholder');
+                const fallbackCover = "https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?q=80&w=1200";
+                
+                bannerPlaceholder.innerHTML = `
+                    <div class="catalog-header-banner" style="background-image: url('${brand.cover || fallbackCover}');">
+                        <div class="catalog-banner-inner">
+                            <img src="${brand.logo}" class="catalog-banner-logo" alt="${brand.name}">
+                            <div class="catalog-banner-text">
+                                <h1>قسم كماليات وإكسسوارات: ${brand.name}</h1>
+                                <p>${brand.desc || 'مجموعة منتقاة ومستوردة خصيصاً لتعديل مركبتك وترقيتها فورا.'}</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                this.applyCatalogFilters();
+                router.navigate('catalog');
+            }
+
+            applyCatalogFilters() {
+                const category = document.getElementById('filterCategorySelect').value;
+                const priceMax = parseInt(document.getElementById('filterPriceRange').value);
+                const container = document.getElementById('catalogProductsContainer');
+                
+                let items = db.products.filter(p => p.brand === this.currentBrandContext);
+                if(category !== 'all') items = items.filter(p => p.category === category);
+                items = items.filter(p => p.price <= priceMax);
+                
+                container.innerHTML = '';
+                if(items.length === 0) {
+                    container.innerHTML = `<p style="grid-column:1/-1; text-align:center; color:var(--text-muted); padding:4rem; font-weight:700;">لا توجد إكسسوارات متوفرة تطابق خيارات التصفية الحالية.</p>`;
+                    return;
+                }
+
+                items.forEach(prod => {
+                    const isWish = db.wishlist.includes(prod.id) ? 'active' : '';
+                    const oldPriceTag = prod.oldPrice ? `<span class="old-price">${prod.oldPrice} ج.م</span>` : '';
+                    const card = document.createElement('div');
+                    card.className = 'product-premium-card';
+                    card.innerHTML = `
+                        <div class="prod-image-frame">
+                            <div class="wishlist-trigger ${isWish}" onclick="ui.toggleWishlist('${prod.id}', this, event)"><i class="fa-solid fa-heart"></i></div>
+                            <div class="prod-meta-tag">${prod.category}</div>
+                            <img src="${prod.img}" alt="${prod.name}">
+                        </div>
+                        <div class="prod-details-pane">
+                            <h3 class="prod-title-text">${prod.name}</h3>
+                            <p class="prod-desc-text">${prod.desc}</p>
+                            <div class="rating-stars">${'<i class="fa-solid fa-star"></i>'.repeat(prod.rating || 5)}</div>
+                            <div class="price-group">
+                                <span class="current-price">${prod.price} ج.م</span>
+                                ${oldPriceTag}
+                            </div>
+                            <div class="action-button-group">
+                                <button class="btn-card-action btn-cart-add" onclick="ui.addToCart('${prod.id}')"><i class="fa-solid fa-cart-plus"></i> إضافة للسلة</button>
+                                <button class="btn-card-action btn-quick-view" onclick="ui.launchQuickView('${prod.id}')">معاينة</button>
+                            </div>
+                        </div>
+                    `;
+                    container.appendChild(card);
+                });
+            }
+
+            handleLiveSearch(query) {
+                if(!query.trim()) {
+                    if(this.currentBrandContext && document.getElementById('view-catalog').style.display === 'block') this.applyCatalogFilters();
+                    return;
+                }
+                router.navigate('catalog');
+                this.currentBrandContext = null;
+                document.getElementById('catalogBannerPlaceholder').innerHTML = `
+                    <div class="catalog-header-banner" style="background-image: url('https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=1200');">
+                        <div class="catalog-banner-inner">
+                            <div class="catalog-banner-text">
+                                <h1>نتائج ومخرجات البحث عن: ${query}</h1>
+                                <p>كل ما يطابق مدخلات استعلامك في المخازن المركزية</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+                const container = document.getElementById('catalogProductsContainer');
+                let items = db.products.filter(p => p.name.includes(query) || p.desc.includes(query));
+                
+                container.innerHTML = '';
+                if(items.length === 0) {
+                    container.innerHTML = `<p style="grid-column:1/-1; text-align:center; color:var(--text-muted); padding:4rem;">لا توجد قطع مطابقة للبحث الحالي.</p>`;
+                    return;
+                }
+                items.forEach(prod => {
+                    const card = document.createElement('div');
+                    card.className = 'product-premium-card';
+                    card.innerHTML = `
+                        <div class="prod-image-frame"><img src="${prod.img}"></div>
+                        <div class="prod-details-pane">
+                            <h3 class="prod-title-text">${prod.name}</h3>
+                            <p class="prod-desc-text">${prod.desc}</p>
+                            <div class="price-group"><span class="current-price">${prod.price} ج.م</span></div>
+                            <div class="action-button-group">
+                                <button class="btn-card-action btn-cart-add" onclick="ui.addToCart('${prod.id}')">إضافة للسلة</button>
+                            </div>
+                        </div>
+                    `;
+                    container.appendChild(card);
+                });
+            }
+
+            toggleWishlist(id, el, ev) {
+                ev.stopPropagation();
+                let list = db.wishlist;
+                if(list.includes(id)) {
+                    list = list.filter(item => item !== id);
+                    el.classList.remove('active');
+                    this.showToast('تمت الإزالة من المفضلة والمستودع الشخصي');
+                } else {
+                    list.push(id);
+                    el.classList.add('active');
+                    this.showToast('تمت الإضافة للمفضلة الشخصية بنجاح');
+                }
+                db.save('wishlist', list);
+            }
+
+            addToCart(id) {
+                let cart = db.cart;
+                const item = cart.find(c => c.id === id);
+                if(item) { item.qty++; } else { cart.push({id: id, qty: 1}); }
+                db.save('cart', cart);
+                this.updateCartCount();
+                this.showToast('تم احتساب وإضافة القطعة داخل سلة التسوق');
+            }
+
+            updateCartCount() {
+                const count = db.cart.reduce((acc, obj) => acc + obj.qty, 0);
+                document.getElementById('globalCartCount').innerText = count;
+            }
+
+            toggleCart(open) {
+                const sidebar = document.getElementById('cartSidebar');
+                const overlay = document.getElementById('cartOverlay');
+                if(open) {
+                    this.renderCartItems();
+                    sidebar.classList.add('active');
+                    overlay.style.display = 'block';
+                } else {
+                    sidebar.classList.remove('active');
+                    overlay.style.display = 'none';
+                }
+            }
+
+            renderCartItems() {
+                const container = document.getElementById('cartItemsContainer');
+                container.innerHTML = '';
+                let total = 0;
+                
+                db.cart.forEach(cartItem => {
+                    const prod = db.products.find(p => p.id === cartItem.id);
+                    if(!prod) return;
+                    total += (prod.price * cartItem.qty);
+                    
+                    const row = document.createElement('div');
+                    row.className = 'cart-hardware-row';
+                    row.innerHTML = `
+                        <img src="${prod.img}" class="cart-row-img">
+                        <div class="cart-row-meta">
+                            <h4>${prod.name}</h4>
+                            <p>${prod.price} ج.م</p>
+                            <div class="cart-row-qty-ctrl">
+                                <button class="qty-adjust-btn" onclick="ui.mutateQty('${prod.id}', -1)">-</button>
+                                <span>${cartItem.qty}</span>
+                                <button class="qty-adjust-btn" onclick="ui.mutateQty('${prod.id}', 1)">+</button>
+                            </div>
+                        </div>
+                        <button class="cart-row-delete" onclick="ui.mutateQty('${prod.id}', -999)"><i class="fa-solid fa-trash-can"></i></button>
+                    `;
+                    container.appendChild(row);
+                });
+                document.getElementById('cartPanelTotal').innerText = `${total} ج.م`;
+            }
+
+            mutateQty(id, delta) {
+                let cart = db.cart;
+                const match = cart.find(c => c.id === id);
+                if(match) {
+                    match.qty += delta;
+                    if(match.qty <= 0 || delta === -999) cart = cart.filter(c => c.id !== id);
+                }
+                db.save('cart', cart);
+                this.updateCartCount();
+                this.renderCartItems();
+            }
+
+            proceedToCheckout() {
+                if(db.cart.length === 0) { this.showToast('السلة فارغة تماماً لا توجد بنود للشحن'); return; }
+                this.toggleCart(false);
+                
+                const summaryContainer = document.getElementById('checkoutSummaryItems');
+                summaryContainer.innerHTML = '';
+                
+                db.cart.forEach(cItem => {
+                    const prod = db.products.find(p => p.id === cItem.id);
+                    if(!prod) return;
+                    const div = document.createElement('div');
+                    div.style.display = 'flex'; div.style.justifyContent = 'space-between'; div.style.marginBottom = '12px';
+                    div.innerHTML = `<span>${prod.name} (×${cItem.qty})</span><span>${prod.price * cItem.qty} ج.م</span>`;
+                    summaryContainer.appendChild(div);
+                });
+                
+                // Reset selected values initially
+                this.selectedShippingGovFee = 0;
+                this.selectedShippingGovName = "";
+                document.getElementById('orderClientGovInput').value = "";
+                
+                this.recalculateCheckoutTotals();
+                router.navigate('checkout');
+            }
+
+            processOrderDispatch(e) {
+                e.preventDefault();
+                
+                // Form validations
+                const phone = document.getElementById('orderClientPhone').value.trim();
+                const phoneRegex = /^01[0125][0-9]{8}$/;
+                if(!phoneRegex.test(phone)) {
+                    alert('خطأ: يرجى إدخال رقم هاتف مصري صحيح ومكون من 11 رقم (مثال: 01273953660).');
+                    return;
+                }
+
+                if(!this.selectedShippingGovName) {
+                    alert('خطأ: يرجى تحديد المحافظة من القائمة المنسدلة لحساب الشحن آلياً.');
+                    return;
+                }
+
+                // Show Loading Animation screen inside form
+                const loader = document.getElementById('checkoutSubmitLoader');
+                loader.style.display = 'flex';
+
+                setTimeout(() => {
+                    let productsSubtotal = 0;
+                    let itemsStringArr = [];
+                    
+                    db.cart.forEach(cItem => {
+                        const prod = db.products.find(p => p.id === cItem.id);
+                        if(prod) {
+                            productsSubtotal += (prod.price * cItem.qty);
+                            itemsStringArr.push(`- ${prod.name} (عدد: ${cItem.qty})`);
+                        }
+                    });
+
+                    const grandFinalTotal = productsSubtotal + this.selectedShippingGovFee;
+                    const orderId = 'FAHD-' + Math.floor(10000 + Math.random() * 90000);
+
+                    const orderObj = {
+                        id: orderId,
+                        name: document.getElementById('orderClientName').value,
+                        phone: phone,
+                        gov: this.selectedShippingGovName,
+                        address: document.getElementById('orderClientAddress').value,
+                        total: grandFinalTotal,
+                        status: 'بانتظار الشحن'
+                    };
+                    
+                    let orders = db.orders; orders.push(orderObj); db.save('orders', orders);
+                    db.save('cart', []); this.updateCartCount();
+                    
+                    loader.style.display = 'none';
+                    this.showToast('تم إرسال وحجز طلبيتك وجاري معالجتها وتجهيز التوصيل للفنيين');
+
+                    // LAUNCH PREMIUM MODAL CONFIRMATION WITH WHATSAPP DISPATCH LOGIC
+                    document.getElementById('modalOrderId').innerText = orderId;
+                    
+                    // Format elegant whatsapp text message template
+                    const whatsappMsgText = encodeURIComponent(
+                        `*طلب حجز جديد من متجر الفهد لإكسسوارات السيارات*\n` +
+                        `━━━━━━━━━━━━━━━━━━\n` +
+                        `• *رقم الطلبية:* ${orderId}\n` +
+                        `• *اسم العميل:* ${orderObj.name}\n` +
+                        `• *رقم الهاتف:* ${orderObj.phone}\n` +
+                        `• *المحافظة:* ${orderObj.gov}\n` +
+                        `• *العنوان:* ${orderObj.address}\n` +
+                        `━━━━━━━━━━━━━━━━━━\n` +
+                        `*القطع المطلوبة:*\n${itemsStringArr.join('\n')}\n` +
+                        `━━━━━━━━━━━━━━━━━━\n` +
+                        `• *حساب المنتجات:* ${productsSubtotal} ج.م\n` +
+                        `• *تكلفة الشحن:* ${this.selectedShippingGovFee} ج.م\n` +
+                        `• *الإجمالي الكلي:* ${grandFinalTotal} ج.م\n\n` +
+                        `_يرجى مراجعة الطلب وتأكيد موعد تسليمه للمندوب فورا._`
+                    );
+                    
+                    document.getElementById('modalSendWhatsappBtn').href = `https://wa.me/201273953660?text=${whatsappMsgText}`;
+                    document.getElementById('orderConfirmationModal').style.display = 'flex';
+
+                    document.getElementById('checkoutForm').reset();
+                    router.navigate('home');
+                }, 1500);
+            }
+
+            launchQuickView(id) {
+                const prod = db.products.find(p => p.id === id);
+                if(!prod) return;
+                const modal = document.getElementById('quickViewModal');
+                const content = document.getElementById('quickViewContent');
+                
+                content.innerHTML = `
+                    <span class="modal-close-abs" onclick="ui.closeQuickView()">&times;</span>
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:2.5rem;">
+                        <div style="background:#fff; border-radius:14px; padding:25px; display:flex; align-items:center; justify-content:center;">
+                            <img src="${prod.img}" style="max-width:100%; max-height:300px; object-fit:contain;">
+                        </div>
+                        <div>
+                            <h2 style="margin-bottom:1.2rem; color:#fff;">${prod.name}</h2>
+                            <p style="color:var(--text-muted); margin-bottom:2rem; font-size:1.05rem;">${prod.desc}</p>
+                            <h3 style="color:var(--accent); font-size:2.2rem; margin-bottom:2.5rem;">${prod.price} ج.م</h3>
+                            <button class="btn-premium" style="width:100%; justify-content:center;" onclick="ui.addToCart('${prod.id}'); ui.closeQuickView();">حجز وشراء فوري</button>
+                        </div>
+                    </div>
+                `;
+                modal.style.display = 'flex';
+            }
+            closeQuickView() { document.getElementById('quickViewModal').style.display = 'none'; }
+            toggleFaq(el) { el.parentElement.classList.toggle('active'); }
+
+            showToast(msg) {
+                const container = document.getElementById('toastContainer');
+                const t = document.createElement('div'); t.className = 'toast-notification';
+                t.innerHTML = `<i class="fa-solid fa-square-check" style="color:var(--accent); font-size:1.3rem;"></i> <span>${msg}</span>`;
+                container.appendChild(t);
+                setTimeout(() => t.remove(), 4500);
+            }
+
+            initFlashTimer() {
+                let duration = 3600 * 5 + 1800;
+                const timerEl = document.getElementById('flashTimer');
+                const loop = () => {
+                    duration--;
+                    const hours = Math.floor(duration / 3600);
+                    const minutes = Math.floor((duration % 3600) / 60);
+                    const seconds = duration % 60;
+                    timerEl.innerText = `${hours.toString().padStart(2,'0')}:${minutes.toString().padStart(2,'0')}:${seconds.toString().padStart(2,'0')}`;
+                    if(duration > 0) setTimeout(loop, 1000);
+                };
+                loop();
+            }
+
+            initHeroCanvas() {
+                const canvas = document.getElementById('heroParticles'); if(!canvas) return;
+                const ctx = canvas.getContext('2d'); let pts = [];
+                const resize = () => { canvas.width = canvas.offsetWidth; canvas.height = canvas.offsetHeight; };
+                window.addEventListener('resize', resize); resize();
+                for(let i=0; i<50; i++) pts.push({ x: Math.random()*canvas.width, y: Math.random()*canvas.height, r: Math.random()*2+1, d: Math.random()*0.4 + 0.1 });
+                const draw = () => {
+                    ctx.clearRect(0,0,canvas.width,canvas.height); ctx.fillStyle = 'rgba(244, 162, 97, 0.35)';
+                    pts.forEach(p => { ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI*2); ctx.fill(); p.y -= p.d; if(p.y < 0) p.y = canvas.height; });
+                    requestAnimationFrame(draw);
+                };
+                draw();
+            }
+        }
+        let ui;
+
+        // ===== FULL ADMINISTRATIVE AND BRAND MANAGEMENT DISPATCH CONTROL PANEL =====
+        class AdminDashboardControl {
+            constructor() {
+                this.isAuthenticated = false;
+                this.temporaryBrandLogoBase64 = null;
+                this.temporaryProductImageBase64 = null;
+                this.initAllDragAndDropZones();
+            }
+
+            verifyAccess() {
+                const code = document.getElementById('adminPasskeycode').value;
+                if(code === 'admin' || code === '123') {
+                    this.isAuthenticated = true;
+                    document.getElementById('adminAuthBarrier').style.display = 'none';
+                    document.getElementById('adminAuthenticatedWorkspace').style.display = 'grid';
+                    this.populateBrandDropdowns();
+                    this.refreshDashboardState();
+                    this.renderShippingFaresManagementTable();
+                    ui.showToast('تمت مطابقة وتأكيد صلاحية الجلسة المشفرة للإدارة');
+                } else {
+                    ui.showToast('كود التوثيق غير صحيح! يرجى إعادة التحقق والكتبة بشكل صحيح');
+                }
+            }
+
+            switchTab(tabId) {
+                document.querySelectorAll('.admin-subview').forEach(v => v.style.display = 'none');
+                document.querySelectorAll('.admin-sidebar-link').forEach(l => l.classList.remove('active'));
+                
+                document.getElementById(`adminTab-${tabId}`).style.display = 'block';
+                document.getElementById(`link-${tabId}`).classList.add('active');
+                
+                if(tabId === 'add-brand') this.resetBrandForm();
+                this.refreshDashboardState();
+            }
+
+            populateBrandDropdowns() {
+                const select = document.getElementById('newProdBrand'); if(!select) return;
+                select.innerHTML = '';
+                db.brands.forEach(b => {
+                    const opt = document.createElement('option'); opt.value = b.id; opt.innerText = b.name;
+                    select.appendChild(opt);
+                });
+            }
+
+            renderShippingFaresManagementTable() {
+                const tbody = document.getElementById('adminShippingTableBody');
+                if(!tbody) return;
+                tbody.innerHTML = '';
+
+                db.shipping.forEach(gov => {
+                    const tr = document.createElement('tr');
+                    tr.innerHTML = `
+                        <td><strong>${gov.name}</strong></td>
+                        <td><input type="number" id="inputFare-${gov.id}" value="${gov.fee}" style="background:var(--primary); border:1px solid var(--border-glass); padding:8px 12px; border-radius:6px; color:#fff; width:120px;"></td>
+                        <td>
+                            <button class="btn-premium" style="padding:6px 14px; font-size:0.85rem; border-radius:8px;" onclick="admin.saveSingleGovShippingFare('${gov.id}')">
+                                <i class="fa-solid fa-floppy-disk"></i> حفظ التعديل
+                            </button>
+                        </td>
+                    `;
+                    tbody.appendChild(tr);
+                });
+            }
+
+            saveSingleGovShippingFare(govId) {
+                const inputVal = parseInt(document.getElementById(`inputFare-${govId}`).value);
+                if(isNaN(inputVal) || inputVal < 0) { alert('خطأ: يرجى كتابة سعر شحن صالح وموجب.'); return; }
+
+                let currentFares = db.shipping;
+                const match = currentFares.find(g => g.id === govId);
+                if(match) {
+                    match.fee = inputVal;
+                    db.save('shipping', currentFares);
+                    ui.showToast(`تم تحديث سعر شحن محافظة ${match.name} بنجاح إلـى ${inputVal} ج.م`);
+                    ui.initSearchableGovernoratesDropdown();
+                }
+            }
+
+            refreshDashboardState() {
+                if(!this.isAuthenticated) return;
+                
+                // General Metrics Live Sync Counters
+                document.getElementById('statTotalBrands').innerText = db.brands.length;
+                document.getElementById('statTotalProducts').innerText = db.products.length;
+                document.getElementById('statTotalOrders').innerText = db.orders.filter(o => o.status === 'بانتظار الشحن').length;
+                const totalRev = db.orders.reduce((acc, o) => acc + o.total, 0);
+                document.getElementById('statTotalRevenue').innerText = `${totalRev} ج.م`;
+
+                // Render Active Brands Table
+                const bBody = document.getElementById('adminBrandsTableBody');
+                bBody.innerHTML = '';
+                db.brands.forEach(b => {
+                    const tr = document.createElement('tr');
+                    tr.innerHTML = `
+                        <td><img src="${b.logo}" style="width:40px; height:40px; object-fit:contain; background:#fff; border-radius:6px; padding:2px;"></td>
+                        <td><strong>${b.name}</strong></td>
+                        <td><span style="background:rgba(255,255,255,0.06); padding:4px 8px; border-radius:6px;">${b.category}</span></td>
+                        <td style="max-width:200px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${b.desc}</td>
+                        <td>
+                            <button class="row-action-btn" style="color:#ffd700; margin-left:10px;" onclick="admin.initiateBrandEdit('${b.id}')"><i class="fa-solid fa-pen-to-square"></i></button>
+                            <button class="row-action-btn btn-row-delete" style="color:var(--accent-dark);" onclick="admin.deleteCarBrand('${b.id}')"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    `;
+                    bBody.appendChild(tr);
+                });
+
+                // Render Active Inventory Table
+                const pBody = document.getElementById('adminProductsTableBody');
+                pBody.innerHTML = '';
+                db.products.forEach(p => {
+                    const tr = document.createElement('tr');
+                    tr.innerHTML = `
+                        <td><img src="${p.img}" style="width:45px; height:45px; object-fit:contain; background:#fff; border-radius:6px; padding:3px;"></td>
+                        <td><strong>${p.name}</strong></td>
+                        <td><code>${p.brand}</code></td>
+                        <td><strong style="color:var(--accent);">${p.price} ج.م</strong></td>
+                        <td>${p.category}</td>
+                        <td>
+                            <button class="row-action-btn btn-row-delete" style="color:var(--accent-dark);" onclick="admin.deleteProduct('${p.id}')"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    `;
+                    pBody.appendChild(tr);
+                });
+
+                // Render Orders Table
+                const oBody = document.getElementById('adminOrdersTableBody');
+                oBody.innerHTML = '';
+                db.orders.forEach(o => {
+                    const tr = document.createElement('tr');
+                    tr.innerHTML = `
+                        <td><code>${o.id}</code></td>
+                        <td>${o.name}</td>
+                        <td>${o.phone}</td>
+                        <td>${o.gov}</td>
+                        <td><strong>${o.total} ج.م</strong></td>
+                        <td><span style="background:rgba(244,162,97,0.15); color:var(--accent); padding:5px 10px; border-radius:6px; font-size:0.85rem; font-weight:700;">${o.status}</span></td>
+                    `;
+                    oBody.appendChild(tr);
+                });
+            }
+
+            initAllDragAndDropZones() {
+                // Brand Logo Drag Drop Installer
+                const bZone = document.getElementById('brandDragDropZone');
+                const bInput = document.getElementById('brandFileInput');
+                if(bZone) {
+                    bZone.onclick = () => bInput.click();
+                    bZone.addEventListener('dragover', (e) => { e.preventDefault(); bZone.classList.add('dragover'); });
+                    bZone.addEventListener('dragleave', () => bZone.classList.remove('dragover'));
+                    bZone.addEventListener('drop', (e) => { e.preventDefault(); bZone.classList.remove('dragover'); if(e.dataTransfer.files.length) this.encodeMimeFile(e.dataTransfer.files[0], 'brand'); });
+                    bInput.onchange = () => { if(bInput.files.length) this.encodeMimeFile(bInput.files[0], 'brand'); };
+                }
+
+                // Product Image Drag Drop Installer
+                const pZone = document.getElementById('productDragDropZone');
+                const pInput = document.getElementById('productFileInput');
+                if(pZone) {
+                    pZone.onclick = () => pInput.click();
+                    pZone.addEventListener('dragover', (e) => { e.preventDefault(); pZone.classList.add('dragover'); });
+                    pZone.addEventListener('dragleave', () => pZone.classList.remove('dragover'));
+                    pZone.addEventListener('drop', (e) => { e.preventDefault(); pZone.classList.remove('dragover'); if(e.dataTransfer.files.length) this.encodeMimeFile(e.dataTransfer.files[0], 'product'); });
+                    pInput.onchange = () => { if(pInput.files.length) this.encodeMimeFile(pInput.files[0], 'product'); };
+                }
+            }
+
+            encodeMimeFile(file, context) {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    if(context === 'brand') {
+                        this.temporaryBrandLogoBase64 = e.target.result;
+                        document.getElementById('brandImagePreviewContainer').style.display = 'block';
+                        document.getElementById('brandUploadedImagePreview').src = e.target.result;
+                    } else {
+                        this.temporaryProductImageBase64 = e.target.result;
+                        document.getElementById('productImagePreviewContainer').style.display = 'block';
+                        document.getElementById('productUploadedImagePreview').src = e.target.result;
+                    }
+                };
+                reader.readAsDataURL(file);
+            }
+
+            handleCreateBrand(e) {
+                e.preventDefault();
+                const fallbackLogo = "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Hyundai_motor_company_logo.svg/1024px-Hyundai_motor_company_logo.svg.png";
+                const fallbackCover = "https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?q=80&w=1200";
+                
+                const editId = document.getElementById('editBrandId').value;
+                let brands = db.brands;
+
+                if(editId) {
+                    const bMatch = brands.find(b => b.id === editId);
+                    if(bMatch) {
+                        bMatch.name = document.getElementById('newBrandName').value;
+                        bMatch.category = document.getElementById('newBrandCategory').value;
+                        bMatch.desc = document.getElementById('newBrandDesc').value;
+                        if(this.temporaryBrandLogoBase64) bMatch.logo = this.temporaryBrandLogoBase64;
+                        else if(document.getElementById('newBrandLogoUrl').value) bMatch.logo = document.getElementById('newBrandLogoUrl').value;
+                        if(document.getElementById('newBrandCoverUrl').value) bMatch.cover = document.getElementById('newBrandCoverUrl').value;
+                    }
+                    ui.showToast('تم حفظ وتعديل كافة بيانات الماركة المحددة بنجاح');
+                } else {
+                    const brandSlug = document.getElementById('newBrandName').value.trim().toLowerCase().replace(/\s+/g, '-');
+                    const bNew = {
+                        id: brandSlug,
+                        name: document.getElementById('newBrandName').value,
+                        category: document.getElementById('newBrandCategory').value,
+                        desc: document.getElementById('newBrandDesc').value,
+                        logo: this.temporaryBrandLogoBase64 || document.getElementById('newBrandLogoUrl').value || fallbackLogo,
+                        cover: document.getElementById('newBrandCoverUrl').value || fallbackCover
+                    };
+                    brands.push(bNew);
+                    ui.showToast('تم بنجاح إدراج علامة سيارات تجارية جديدة وبناء كتالوجها الخاص');
+                }
+
+                db.save('brands', brands);
+                document.getElementById('brandCreationForm').reset();
+                this.resetBrandForm();
+                
+                ui.initHomeBrands();
+                this.populateBrandDropdowns();
+                this.switchTab('manage-brands');
+            }
+
+            initiateBrandEdit(id) {
+                const b = db.brands.find(brand => brand.id === id);
+                if(!b) return;
+                
+                this.switchTab('add-brand');
+                document.getElementById('brandFormTitle').innerText = `تعديل بيانات الماركة: ${b.name}`;
+                document.getElementById('editBrandId').value = b.id;
+                document.getElementById('newBrandName').value = b.name;
+                document.getElementById('newBrandCategory').value = b.category;
+                document.getElementById('newBrandDesc').value = b.desc;
+                document.getElementById('newBrandLogoUrl').value = b.logo.startsWith('data:') ? '' : b.logo;
+                document.getElementById('newBrandCoverUrl').value = b.cover;
+                
+                if(b.logo) {
+                    document.getElementById('brandImagePreviewContainer').style.display = 'block';
+                    document.getElementById('brandUploadedImagePreview').src = b.logo;
+                }
+            }
+
+            resetBrandForm() {
+                document.getElementById('brandFormTitle').innerText = "إضافة علامة تجارية (ماركة سيارات) جديدة في الكتالوج";
+                document.getElementById('editBrandId').value = '';
+                this.temporaryBrandLogoBase64 = null;
+                document.getElementById('brandImagePreviewContainer').style.display = 'none';
+            }
+
+            deleteCarBrand(id) {
+                if(confirm('تحذير: مسح الماركة سيؤدي إلى إخفائها من الواجهة ولكن المنتجات ستبقى محفوظة. هل تود الاستمرار الفوري؟')) {
+                    let brands = db.brands.filter(b => b.id !== id);
+                    db.save('brands', brands);
+                    ui.showToast('تم مسح العلامة التجارية وحذفها نهائياً من مصفوفة التخزين المحلي الكلي');
+                    ui.initHomeBrands();
+                    this.populateBrandDropdowns();
+                    this.refreshDashboardState();
+                }
+            }
+
+            handleCreateProduct(e) {
+                e.preventDefault();
+                const fallbackImg = "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=600";
+                const pNew = {
+                    id: 'p-' + Date.now(),
+                    name: document.getElementById('newProdName').value,
+                    brand: document.getElementById('newProdBrand').value,
+                    price: parseInt(document.getElementById('newProdPrice').value),
+                    oldPrice: parseInt(document.getElementById('newProdOldPrice').value) || null,
+                    category: document.getElementById('newProdCategory').value,
+                    desc: document.getElementById('newProdDesc').value,
+                    img: this.temporaryProductImageBase64 || document.getElementById('newProdImgUrl').value || fallbackImg,
+                    rating: 5
+                };
+
+                let products = db.products; products.unshift(pNew); db.save('products', products);
+                ui.showToast('تم إدراج القطعة الجديدة وتعيينها فورياً تحت كتالوج الماركة المخصصة لها');
+                
+                document.getElementById('productCreationForm').reset();
+                this.temporaryProductImageBase64 = null;
+                document.getElementById('productImagePreviewContainer').style.display = 'none';
+                this.switchTab('manage-products');
+            }
+
+            deleteProduct(id) {
+                if(confirm('هل تود بالتأكيد التخلص من هذه القطعة وحذفها بشكل نهائي من المستودعات المتاحة؟')) {
+                    let products = db.products.filter(p => p.id !== id); db.save('products', products);
+                    ui.showToast('تم حذف وإزالة القطعة بنجاح كامل من المخزون والكتالوج العام للموقع');
+                    this.refreshDashboardState();
+                }
+            }
+
+            exportToExcel() {
+                let csv = 'اسم المنتج,الماركة,السعر الحالي,الفئة الفنية\n';
+                db.products.forEach(p => { csv += `"${p.name}","${p.brand}",${p.price},"${p.category}"\n`; });
+                const blob = new Blob([new Uint8Array([0xEF, 0xBB, 0xBF]), csv], { type: 'text/csv;charset=utf-8;' });
+                const link = document.createElement('a'); link.href = URL.createObjectURL(blob);
+                link.setAttribute('download', 'Inventory_Fahd_Automotive_2026.csv');
+                document.body.appendChild(link); link.click(); document.body.removeChild(link);
+            }
+        }
+        let admin;
+
+        // PLATFORM INITIALIZER EXECUTOR ON FULL SYSTEM LOAD
+        document.addEventListener('DOMContentLoaded', () => {
+            router = new RouterEngine();
+            ui = new CarAccessoriesUI();
+            admin = new AdminDashboardControl();
+
+            // Progress tracking layer synchronizer
+            window.addEventListener('scroll', () => {
+                const scrollableHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                const progressRatio = (window.scrollY / scrollableHeight);
+                document.getElementById("progressBar").style.transform = `scaleX(${progressRatio})`;
+            });
+        });
+    </script>
+</body>
+</html>
